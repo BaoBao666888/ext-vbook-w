@@ -5,6 +5,17 @@
   },
   "data": [
     {
+      "name": "Legado Universal",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/legado/plugin.zip",
+      "version": 1,
+      "source": "https://legado.invalid",
+      "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/legado/icon.png",
+      "description": "Đọc truyện chữ, truyện tranh, nghe sách và xem video. Nhập riêng một nguồn mới sẽ bật JS và WebView. Nguồn có thể gửi dữ liệu tới tên miền khác.",
+      "locale": "zh-CN",
+      "type": "novel"
+    },
+    {
       "name": "AI Chat",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/aichat/plugin.zip",
