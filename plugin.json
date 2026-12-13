@@ -8,7 +8,7 @@
       "name": "Legado Universal",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/legado/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://legado.invalid",
       "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/legado/icon.png",
       "description": "Đọc truyện chữ, truyện tranh, nghe sách và xem video. Nhập riêng một nguồn mới sẽ bật JS và WebView. Nguồn có thể gửi dữ liệu tới tên miền khác.",
@@ -737,6 +737,18 @@
       "description": "Đọc tiểu thuyết trên sto9.com.",
       "locale": "zh_CN",
       "type": "chinese_novel"
+    },
+    {
+      "name": "DesireScans",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/desirescans/plugin.zip",
+      "version": 1,
+      "source": "https://desirescans.com",
+      "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/desirescans/icon.png",
+      "description": "Đọc manhwa, manhua, manga trên DesireScans.",
+      "locale": "en_US",
+      "type": "comic",
+      "tag": "nsfw"
     }
   ]
 }
