@@ -5,6 +5,17 @@
   },
   "data": [
     {
+      "name": "Xbanxia [半夏]",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/xbanxia/plugin.zip",
+      "version": 3,
+      "source": "https://www.xbanxia.cc",
+      "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/xbanxia/icon.png",
+      "description": "Đọc truyện trên 半夏小說 (www.xbanxia.cc)",
+      "locale": "zh_CN",
+      "type": "chinese_novel"
+    },
+    {
       "name": "Legado Universal",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/legado/plugin.zip",
