@@ -95,7 +95,7 @@
       "name": "Google Translate",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/googletranslate/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://translate.google.com/",
       "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/googletranslate/icon.png",
       "description": "Dịch văn bản bằng Google Translate.",
