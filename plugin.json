@@ -260,10 +260,10 @@
       "name": "BLVietsub",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/blvietsub/plugin.zip",
-      "version": 9,
-      "source": "https://www.blvietsub.vip/",
+      "version": 10,
+      "source": "https://blvietsub.xyz/",
       "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/blvietsub/icon.png",
-      "description": "Xem phim BL Vietsub từ BLVietsub. Nguồn phát ưu tiên Dailymotion native HLS.",
+      "description": "Xem phim BL vietsub trên blvietsub.xyz.\nDL = Dailymotion, DT = D.tube, RU = Rumble, OK = OK.ru. HX phát bằng player web. SS, VK và VN không phát được trong app.",
       "locale": "vi_VN",
       "type": "video"
     },
