@@ -771,7 +771,6 @@
       "description": "Bài hát, album, playlist và bảng xếp hạng NhacCuaTui. Hỗ trợ lời đồng bộ và lời chữ khi nguồn cung cấp.",
       "locale": "vi_VN",
       "type": "audio"
-    },
-
+    }
   ]
 }
