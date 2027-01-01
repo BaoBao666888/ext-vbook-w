@@ -760,6 +760,18 @@
       "locale": "en_US",
       "type": "comic",
       "tag": "nsfw"
-    }
+    },
+    {
+      "name": "NhacCuaTui",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/nhaccuatui/plugin.zip",
+      "version": 1,
+      "source": "https://www.nhaccuatui.com/",
+      "icon": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/nhaccuatui/icon.png",
+      "description": "Bài hát, album, playlist và bảng xếp hạng NhacCuaTui. Hỗ trợ lời đồng bộ và lời chữ khi nguồn cung cấp.",
+      "locale": "vi_VN",
+      "type": "audio"
+    },
+
   ]
 }
